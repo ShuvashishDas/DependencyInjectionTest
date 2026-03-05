@@ -1773,11 +1773,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Workspace\\Personal\\repos\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest.csproj",
+      "projectUniqueName": "C:\\Workspace\\GitHub\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest.csproj",
       "projectName": "DependencyInjectionTest",
-      "projectPath": "C:\\Workspace\\Personal\\repos\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest.csproj",
+      "projectPath": "C:\\Workspace\\GitHub\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest.csproj",
       "packagesPath": "C:\\Users\\ShuvashishDas\\.nuget\\packages\\",
-      "outputPath": "C:\\Workspace\\Personal\\repos\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest\\obj\\",
+      "outputPath": "C:\\Workspace\\GitHub\\DependencyInjectionTest\\DependencyInjectionTest\\DependencyInjectionTest\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1837,7 +1837,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
